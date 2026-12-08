@@ -7,7 +7,7 @@ category: Security, Quantum Resistance, Crypto Agility
 subtitle: 'Quantum computers threaten the mathematics behind the cryptography that secures everything from online shopping and bank transfers to bitcoin. Nobody knows when Q-Day, the day a quantum computer can break today’s locks, will arrive. AI has added another uncertainty: whether the cryptographic locks we’ve trusted for decades have weaknesses we don’t know about. The race is already on to replace them, and to build systems agile enough to do it again.'
 date: '2026-11-30T12:00:00.000Z'
 author:
-  - 'github:nervosnetwork'
+  - 'github:brian-naughton'
 ---
 
 ## Satoshi’s Treasure
