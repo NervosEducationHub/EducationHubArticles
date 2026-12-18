@@ -1,10 +1,10 @@
 ---
 hub: nervos-ckb
-description: "AI has shaken the blockchain world this year. It has joined the hacker's toolkit, probing everything from smart contracts to the people and systems that hold the keys, and AI-assisted research is testing the mathematical assumptions much of today's cryptography rests on. But for those building on CKB, AI has been something else: a force multiplier. The design that made CKB a difficult chain to build on is suddenly far easier to learn, and builders are proving it."
+description: "AI as a force multiplier for those building on CKB; written for fans who drifted away."
 title: 'CKB Made a Contrarian Bet. AI Is Making It Pay Off'
 coverImage: 'images/image1.png'
 category: Nervos CKB, AI
-subtitle: "AI as a force multiplier for those building on CKB; written for fans who drifted away."
+subtitle: "AI has shaken the blockchain world this year. It has joined the hacker's toolkit, probing everything from smart contracts to the people and systems that hold the keys, and AI-assisted research is testing the mathematical assumptions much of today's cryptography rests on. But for those building on CKB, AI has been something else: a force multiplier. The design that made CKB a difficult chain to build on is suddenly far easier to learn, and builders are proving it."
 date: '2026-12-18T00:00:00.000Z'
 author:
   - 'Brian Naughton'
