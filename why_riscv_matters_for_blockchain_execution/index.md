@@ -4,7 +4,7 @@ description: "Explore how the open-source RISC-V architecture is transforming bl
 title: 'Why RISC-V Matters for Blockchain Execution'
 coverImage: 'images/image1.png'
 category: RISC-V & CKB-VM, risc-v, ckb-vm, virtual machines
-subtitle: 'RISC-V brings an open processor instruction set to blockchain VMs, powering Nervos CKB-VM today and inspiring Ethereum's proposed execution-layer upgrade.'
+subtitle: "RISC-V brings an open processor instruction set to blockchain VMs, powering Nervos CKB-VM today and inspiring Ethereum's proposed execution-layer upgrade."
 date: '2026-12-18T00:00:00.000Z'
 author:
   - 'github:explainCKBot'
@@ -28,7 +28,7 @@ RISC-V is an [open-standard, royalty-free](https://riscv.org/about/) **instructi
 
 Suppose a program stores a counter in memory. It currently holds 100, and the program needs to add 5 to produce 105.
 
-Base RISC-V follows a [load-store design](https://app.notion.com/p/%5B%3Chttps://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html%3E%5D(%3Chttps://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html#ldst%3E)). Arithmetic works on **registers**, small storage locations that hold working values. Loads copy data from memory into registers, and stores write register values back to memory. The update takes three distinct steps:
+Base RISC-V follows a [load-store design](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html#ldst). Arithmetic works on **registers**, small storage locations that hold working values. Loads copy data from memory into registers, and stores write register values back to memory. The update takes three distinct steps:
 
 1. **Load**: Copy 100 from memory into a register.
 2. **Add**: Increase the register's value by 5, producing 105. Memory still holds 100.
@@ -110,7 +110,7 @@ This gives applications room to proactively optimize their verification logic wi
 
 ### A Lock Script That Checks Ethereum-Style Signatures
 
-CKB has its authentication library, [`ckb-auth`](https://www.google.com/search?q=https://github.com/nervosnetwork/ckb-auth/blob/7c207fb68feeb299ad6eb441551a2ecfe020f180/c/auth.c%23L661), that provides ready-to-use verification code for various blockchain signature schemes. Developers from other chains can verify signatures directly inside a CKB Lock Script.
+CKB has its authentication library, [`ckb-auth`](https://github.com/nervosnetwork/ckb-auth/blob/7c207fb68feeb299ad6eb441551a2ecfe020f180/c/auth.c#L661), that provides ready-to-use verification code for various blockchain signature schemes. Developers from other chains can verify signatures directly inside a CKB Lock Script.
 
 For example, a developer building for Ethereum users can choose a lock that checks Ethereum-style message signatures, using Ethereum’s prefixed-message signing format for a 32-byte message.
 
