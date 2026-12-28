@@ -1,5 +1,5 @@
 ---
-hub: Quantum Computing & Blockchain Security
+hub: hub: quantum-computing-blockchain-security
 description: "Learn how Grover’s algorithm delivers a quadratic speedup in quantum search, its practical limits, and what it means for SHA-256, AES-256, mining, and wallets."
 title: "Grover’s Algorithm Explained: How Quantum Search Works and Impacts Blockchains"
 coverImage: 'images/image1.png'
