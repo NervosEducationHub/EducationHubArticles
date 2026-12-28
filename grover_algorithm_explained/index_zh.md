@@ -1,5 +1,5 @@
 ---
-hub: Quantum Computing & Blockchain Security
+hub: quantum-computing-blockchain-security
 description: "了解格罗弗算法如何为量子搜索带来平方级加速、它的实际局限，以及它对 SHA-256、AES-256、挖矿和钱包意味着什么。"
 title: '格罗弗算法详解：量子搜索如何运作，又如何影响区块链'
 coverImage: 'images/image1.png'
