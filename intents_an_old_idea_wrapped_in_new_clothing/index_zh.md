@@ -19,7 +19,7 @@ date: '2024-06-11T16:00:00.000Z'
 
 过去两年，这些生态的开发者开始认识到在交易中指定结果的重要性，“意图”也因此登场。
 
-命令式区块链世界带来了“MEV 供应链”，而这些意图项目试图重新构想整个技术栈，将重点从执行步骤转向用户表达的结果。其中较为知名的项目包括求解器基础设施提供商 [Khalani](https://khalani.network/)，意图网络 [1inch](https://1inch.io/)、[Anoma](https://anoma.net/)、[Across](https://across.to/)、[Aori](https://www.aori.io/)、[Aperture](https://aperture.finance/)、[Bebop](https://bebop.xyz/)、[Brink](https://www.brink.trade/)、[CowSwap](https://cow.fi/)、[DeBridge](https://debridge.finance/)、Everclear（前身为 [Connext](https://www.connext.network/)）、[FastLane Atlas](https://github.com/FastLane-Labs/atlas/tree/main)、[Flashbots](https://www.flashbots.net/)、Flood、[Intentify](https://www.intentify.network/)、[IntentX](https://intentx.io/)、[Mycel](https://mycel.land/)、[Paraswap](https://www.paraswap.io/)、[Particle](https://particle.network/)、[RainLang](https://rainlang.xyz/)、[RouterProtocol](https://www.routerprotocol.com/)、[Shogun](https://twitter.com/shogunfi)、[Socket](https://www.socket.tech/)、[Symm](https://symm.io/)、[UniswapX](https://uniswap.org/)、[Valantis](https://valantis.xyz/)，以及以意图为中心的区块链 Essential。
+命令式区块链世界带来了“MEV 供应链”，而这些意图项目试图重新构想整个技术栈，将重点从执行步骤转向用户表达的结果。其中较为知名的项目包括求解器基础设施提供商 [Khalani](https://khalani.network/)，意图网络 [1inch](https://1inch.io/)、[Anoma](https://anoma.net/)、[Across](https://across.to/)、Aori、[Aperture](https://aperture.finance/)、[Bebop](https://bebop.xyz/)、[Brink](https://www.brink.trade/)、[CowSwap](https://cow.fi/)、[DeBridge](https://debridge.finance/)、Everclear（前身为 [Connext](https://www.connext.network/)）、[FastLane Atlas](https://github.com/FastLane-Labs/atlas/tree/main)、[Flashbots](https://www.flashbots.net/)、Flood、[Intentify](https://www.intentify.network/)、[IntentX](https://intentx.io/)、[Mycel](https://mycel.land/)、[Paraswap](https://www.paraswap.io/)、[Particle](https://particle.network/)、[RainLang](https://rainlang.xyz/)、[RouterProtocol](https://www.routerprotocol.com/)、[Shogun](https://twitter.com/shogunfi)、[Socket](https://www.socket.tech/)、[Symm](https://symm.io/)、[UniswapX](https://uniswap.org/)、[Valantis](https://valantis.xyz/)，以及以意图为中心的区块链 Essential。
 
 
 ## 区块链为什么需要意图？
@@ -28,7 +28,7 @@ date: '2024-06-11T16:00:00.000Z'
 
 在基于账户的区块链中，网络目标与用户需求之间存在天然张力。网络首先要对系统状态（state）达成共识。给定初始状态和一组交易，也就是用户的命令式指令，任何节点都能按照协议规则计算出下一个状态。所有节点遵循相同的协议规则、运行相同的虚拟机（VM），就会得到相同的计算结果，从而在全网对系统状态达成共识。
 
-*要更深入地理解意图，需要先了解 UTXO 区块链与基于账户的区块链在架构上的基本差异。我们的文章[《如何优化 Layer 1 区块链的模块化能力》](https://www.nervos.org/knowledge-base/optimizing_layer_1_for_modularity#blockchains_are_for_verification%2C_not_computation)是了解这一主题的好资料。*
+*要更深入地理解意图，需要先了解 UTXO 区块链与基于账户的区块链在架构上的基本差异。我们的文章[《如何优化 Layer 1 区块链的模块化能力》](https://www.nervos.org/knowledge-base/optimizing_layer_1_for_modularity#user-content-section-1)是了解这一主题的好资料。*
 
 而用户的首要目标，是实现自己想要的结果。简单的点对点支付通常没有问题，因为这类交易完全显式。它们明确指定需要进行哪些状态变更，并证明用户或签名者有权进行这些变更。
 
@@ -114,7 +114,7 @@ _订单流数据显示，以太坊基于交易的订单中，约 26% 经由基�
 <em>“在当前基于账户模型的智能合约系统中，合约并不共同掌握其执行所处交易的信息，也不共同掌握如何解释其他合约含义的信息。因此，现代智能合约系统的互操作性只停留在表面，在支持以意图为中心的交互方面存在根本限制。这很好地说明了，系统基础层的设计决策无法通过抽象完全消除。” — <a href="https://blog.khalani.network/intents-solvers-and-everything-aggregators">Tannr Allard</a>，Khalani Network 首席技术官</em></p>
 
 
-基于 UTXO 的链，其交易本质上是声明式的，因此以意图为中心的范式自然就会出现。这种编程范式差异确实会给去中心化应用的开发者带来学习成本，但也为许多困扰账户链研究人员的问题提供了现成的解决方案，包括[并行性](https://www.nervos.org/knowledge-base/utxo_vs_account_based#key_differences_in_utxo_vs._account-based_blockchains)、隐私、意图以及[局部手续费市场](https://www.helius.dev/blog/solana-fees-in-theory-and-practice)。
+基于 UTXO 的链，其交易本质上是声明式的，因此以意图为中心的范式自然就会出现。这种编程范式差异确实会给去中心化应用的开发者带来学习成本，但也为许多困扰账户链研究人员的问题提供了现成的解决方案，包括[并行性](https://www.nervos.org/knowledge-base/utxo_vs_account_based#user-content-section-3)、隐私、意图以及[局部手续费市场](https://www.helius.dev/blog/solana-fees-in-theory-and-practice)。
 
 事实上，比特币是第一条声明式区块链，但由于表达能力不足，在讨论意图时通常不会提到它。不过，[SegWit](https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki) 和 [Taproot](https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2018-January/015614.html) 升级显著提升了比特币的可编程性，推动了 [Ordinals、铭文（inscriptions）的兴起](https://www.nervos.org/knowledge-base/guide_to_inscriptions)，以及 Atomicals、Runes 和整个比特币 Layer 2 网络生态的发展。最近，甚至出现了可能引入基于意图的交易基础设施的提案。
 
@@ -167,7 +167,7 @@ _如果想深入了解契约及其潜在用途，[这篇文章](https://blog.cas
 
 _“CKB 继承了比特币架构的思想，将 UTXO 模型泛化为 Cell 模型，保留了比特币的一致性与简洁性。在 Nervos CKB 中，所有状态都存储在 Cell 中，所有计算都在链下完成，所有验证工作都由节点处理。”_
 
-Cell 模型与 CKB 基于 RISC-V、极为灵活的虚拟机 [CKB-VM](https://www.nervos.org/knowledge-base/nervos_overview_of_a_layered_blockchain#ckb-vm%3A_a_virtual_machine_built_using_the_risc-v_instruction_set) 相结合，为 CKB 带来了无限潜力。类型脚本通常用来实现 Cell 转换的验证逻辑，可以将其理解为状态转换；锁定脚本则定义花费条件，这些条件可以包含签名验证之外的任意规则。
+Cell 模型与 CKB 基于 RISC-V、极为灵活的虚拟机 [CKB-VM](https://www.nervos.org/knowledge-base/nervos_overview_of_a_layered_blockchain#user-content-section-5) 相结合，为 CKB 带来了无限潜力。类型脚本通常用来实现 Cell 转换的验证逻辑，可以将其理解为状态转换；锁定脚本则定义花费条件，这些条件可以包含签名验证之外的任意规则。
 
 要理解 CKB 的新数据模型如何支持意图，只需看看[开放交易（Open Transactions）](https://talk.nervos.org/t/ckb-open-transaction-otx-cobuild-protocol-overview/7739)（OTX）。OTX 旨在成为 Cell 模型上意图的一种通用实现。
 

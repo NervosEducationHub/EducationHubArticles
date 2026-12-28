@@ -83,7 +83,7 @@ Nervos 独特的两种代币发行方式，不仅使矿工报酬独立于交易�
 
 ![饼图显示了运行在云服务提供商上的以太坊节点分布情况，其中 Amazon.com 占据了最大的份额，达到 65.0%。](images/image8.png "image_tooltip")
  \
-_由网络服务提供商运行的以太坊全节点分布图。来源：[Ethernodes](https://ethernodes.org/networkType/Hosting)_
+_由网络服务提供商运行的以太坊全节点分布图。来源：[Ethernodes](https://www.ethernodes.org/network-types)_
 
 因此，目前以太坊超过 62% 的全节点依赖中心化的云计算服务提供商，其中 65% 的托管节点运行在 AWS 上。也就是说，由于节点层面严重缺乏去中心化，以太坊已经暴露在中心故障点的威胁之下，这意味着如果要在协议层面攻击以太坊，所需要做的就是攻击几个中心化、受到良好监管的实体。
 

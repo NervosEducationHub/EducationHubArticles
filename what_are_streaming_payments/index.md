@@ -131,7 +131,7 @@ For streaming payments, that means an AI agent can keep liquidity in the network
 
 Fiber also supports multiple asset types, including CKB and User-Defined Tokens such as stablecoins, making it possible for streaming payments to use assets better suited to pricing digital services.
 
-To learn more about how Fiber functions as the foundational infrastructure for this autonomous economy, see [*Fiber Network: An Open Payment Network for the Digital Economy*](https://www.nervos.org/knowledge-base/fiber_network#machine-to-machine_payments)*.*
+To learn more about how Fiber functions as the foundational infrastructure for this autonomous economy, see [*Fiber Network: An Open Payment Network for the Digital Economy*](https://www.nervos.org/knowledge-base/fiber_network#user-content-section-6)*.*
 
 ## Conclusion
 

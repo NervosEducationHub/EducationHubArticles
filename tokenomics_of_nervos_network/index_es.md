@@ -81,7 +81,7 @@ Por otro lado, Ethereum cobra cantidades fijas de gas por insertar nuevos valore
 
 ![alt_text](images/image8.png "image_tooltip")
  \
-_Distribución de nodos de Ethereum a cargo de proveedores de servicios web. Fuente: [Ethernodes](https://ethernodes.org/networkType/Hosting)._
+_Distribución de nodos de Ethereum a cargo de proveedores de servicios web. Fuente: [Ethernodes](https://www.ethernodes.org/network-types)._
 
 Como resultado, más del 62 % de los nodos completos de Ethereum actualmente dependen de proveedores de computación en la nube centralizados, y el 65 % de estos nodos alojados se ejecutan en AWS. Es decir, Ethereum ya está expuesto a puntos centrales de fallo debido a una grave falta de descentralización a nivel de nodo, lo que significa que si un actor estatal fuera a atacar Ethereum a nivel de protocolo, todo lo que tendría que hacer es ir tras un par de entidades centralizadas y bien reguladas.
 

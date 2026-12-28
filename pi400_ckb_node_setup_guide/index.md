@@ -172,11 +172,11 @@ sudo apt-get install -y git gcc libc6-dev pkg-config libssl-dev libclang-dev cla
 
 Next install the required Openssl libraries
 
-wget http://ports.ubuntu.com/pool/main/o/openssl/libssl1.1\_1.1.0g-2ubuntu4\_arm64.deb
+wget http://ports.ubuntu.com/pool/main/o/openssl/libssl1.1_1.1.0g-2ubuntu4_arm64.deb
 
 sudo dpkg -i libssl1.1\_1.1.0g-2ubuntu4\_arm64.deb
 
-wget http://ports.ubuntu.com/pool/main/o/openssl/openssl\_1.1.1f-1ubuntu2\_arm64.deb
+wget http://ports.ubuntu.com/pool/main/o/openssl/openssl_1.1.1f-1ubuntu2_arm64.deb
 
 sudo dpkg -i openssl\_1.1.1f-1ubuntu2\_arm6d ![A terminal downloads the ARM64 libssl1.1 Debian package from Ubuntu's package archive.](images/image24.png)![A terminal confirms the ARM64 OpenSSL 1.1.1f Debian package download completed.](images/image25.png)
 
