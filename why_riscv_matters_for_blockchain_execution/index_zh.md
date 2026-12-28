@@ -28,7 +28,7 @@ RISC-V 是一种[采用开放标准、免版税](https://riscv.org/about/)的**�
 
 假设程序在内存中存储了一个计数器。它当前的值为 100，程序需要加上 5，得到 105。
 
-基础 RISC-V 遵循[加载—存储设计](https://app.notion.com/p/%5B%3Chttps://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html%3E%5D(%3Chttps://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html#ldst%3E))（load-store design）。算术运算针对**寄存器**（registers）进行，寄存器是用于保存工作数值的小型存储位置。加载操作把数据从内存复制到寄存器，存储操作则把寄存器中的值写回内存。这次更新分为三个独立步骤：
+基础 RISC-V 遵循[加载—存储设计](https://docs.riscv.org/reference/isa/v20260120/unpriv/rv32.html#ldst)（load-store design）。算术运算针对**寄存器**（registers）进行，寄存器是用于保存工作数值的小型存储位置。加载操作把数据从内存复制到寄存器，存储操作则把寄存器中的值写回内存。这次更新分为三个独立步骤：
 
 1. **加载**：把内存中的 100 复制到寄存器。
 2. **相加**：将寄存器中的值加上 5，得到 105。此时内存中仍是 100。
@@ -72,7 +72,7 @@ RISC-V 是基于寄存器的开放 CPU 指令集，比基于栈的 EVM 更接近
 
 执行程序与为程序生成证明是两项不同的任务。ZK 证明系统可以生成密码学证明，证明一项计算已正确完成。另一方无需重复全部计算，就能检查该证明。
 
-[Succinct 的 SP1](https://docs.succinct.xyz/docs/sp1/introduction)、[RISC Zero](https://risczero.com/) 等多个 ZK 证明系统，专门用于证明 RISC-V 程序的执行。目前，为以太坊智能合约生成证明，需要在 RISC-V 中运行 EVM 解释器（interpreter）：SP1 执行 [Reth](https://blog.succinct.xyz/sp1-reth/) 客户端，而 RISC Zero 的 [Zeth](https://github.com/boundless-xyz/zeth) 则运行基于 Rust 的 REVM。
+[Succinct 的 SP1](https://docs.succinct.xyz/docs/sp1/introduction)、[RISC Zero](https://risczero.com/) 等多个 ZK 证明系统，专门用于证明 RISC-V 程序的执行。目前，为以太坊智能合约生成证明，需要在 RISC-V 中运行 EVM 解释器（interpreter）：SP1 执行 [Reth](https://blog.succinct.xyz/sp1-reth/) 客户端，而 RISC Zero 的 [Zeth](https://web.archive.org/web/20260207204435/https://github.com/boundless-xyz/zeth) 则运行基于 Rust 的 REVM。
 
 解释器本身也是一个程序，会读取合约的 EVM 指令、跟踪工作数值并执行操作。因此，除了合约本身，证明者还必须为所有这些转换步骤生成证明。
 

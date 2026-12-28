@@ -72,7 +72,7 @@ As a register-based, open CPU instruction set, RISC-V operates closer to bare me
 
 Executing a program and proving it are different tasks. A ZK proving system can generate cryptographic proof that a computation was carried out correctly. Another party can check that proof without repeating the full computation.
 
-Several ZK proving systems, such as [Succinct's SP1](https://docs.succinct.xyz/docs/sp1/introduction) and [RISC Zero](https://risczero.com/), are designed specifically to prove the execution of RISC-V programs. Today, proving an Ethereum smart contract requires running an EVM interpreter inside RISC-V, with SP1 executing the [Reth](https://blog.succinct.xyz/sp1-reth/) client and RISC Zero's [Zeth](https://github.com/boundless-xyz/zeth) running the Rust-based REVM.
+Several ZK proving systems, such as [Succinct's SP1](https://docs.succinct.xyz/docs/sp1/introduction) and [RISC Zero](https://risczero.com/), are designed specifically to prove the execution of RISC-V programs. Today, proving an Ethereum smart contract requires running an EVM interpreter inside RISC-V, with SP1 executing the [Reth](https://blog.succinct.xyz/sp1-reth/) client and RISC Zero's [Zeth](https://web.archive.org/web/20260207204435/https://github.com/boundless-xyz/zeth) running the Rust-based REVM.
 
 The interpreter is itself a program that reads the contract’s EVM instructions, tracks working values, and carries out operations. Because of this, the prover must prove all these translation steps on top of the contract itself.
 

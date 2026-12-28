@@ -90,7 +90,7 @@ Cecilia 清楚地描述了这个过程：“groth16-ckb 验证器，是我向自
 
 Smilez 也一直在开发 [FiberFlow](https://github.com/chukwuma619/fiberflow)。它解决的是一个相关但不同的问题：帮助商家通过 Fiber 接受支付。项目结合了自托管的支付后端、发票和 webhook API、结账页面及商家仪表盘，希望减少商店为接受 Fiber 通道支付而需要自行构建的基础设施。
 
-FiberFlow 提供公开的测试网演示，包括一个[面向顾客的演示商店](https://fiberflow-eight.vercel.app/)和一个[商家仪表盘](https://backr.site/)。它仍在积极开发，因此，更准确的说法是一个能运行的测试网演示，而非已经全面上线的支付产品。
+FiberFlow 提供公开的测试网演示，包括一个面向顾客的演示商店和一个商家仪表盘。它仍在积极开发，因此，更准确的说法是一个能运行的测试网演示，而非已经全面上线的支付产品。
 
 这两个项目相辅相成。Fiber Studio 侧重于让节点更容易运行，FiberFlow 则侧重于让收款功能更容易集成。两者都体现了 Smilez 的兴趣所在：减少底层技术与潜在使用者之间的阻碍。
 

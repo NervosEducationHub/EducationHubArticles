@@ -157,7 +157,7 @@ QRL 目前正在开发 [Project Zond](https://www.theqrl.org/blog/embracing-sphi
 
 ### 5）QubitChain：绑定于 PQC 的格密码基础
 
-[QubitChain](https://qubitchain.io/) 将自己描述为一条从创链时起就围绕 NIST 标准化格密码构建的后量子区块链。其资料称，网络的交易签名机制是 ML-DSA，这一算法源自 CRYSTALS-Dilithium，并被标准化为 FIPS 204。资料还提到使用 ML-KEM，在节点通信和客户端会话中进行量子安全的密钥封装（key encapsulation）；该算法源自 CRYSTALS-Kyber，并被标准化为 FIPS 203。
+[QubitChain](https://web.archive.org/web/20251108234158/https://qubitchain.io/) 将自己描述为一条从创链时起就围绕 NIST 标准化格密码构建的后量子区块链。其资料称，网络的交易签名机制是 ML-DSA，这一算法源自 CRYSTALS-Dilithium，并被标准化为 FIPS 204。资料还提到使用 ML-KEM，在节点通信和客户端会话中进行量子安全的密钥封装（key encapsulation）；该算法源自 CRYSTALS-Kyber，并被标准化为 FIPS 203。
 
 这让 QubitChain 具有原生后量子设计，而不是从椭圆曲线签名改造迁移的路径。代价是，其安全模型似乎与一组特定的 NIST 标准化格密码原语紧密绑定。短期内这可能是优势，但也使密码敏捷性成为一个重要问题：如果标准、实现或最佳实践随时间变化，网络的适应能力，将与最初选择什么算法同样重要。
 

@@ -158,7 +158,7 @@ This makes Abelian distinct from projects that treat quantum resistance primaril
 
 ### 5) QubitChain: PQC-Bound Lattice Foundation
 
-[QubitChain](https://qubitchain.io/) presents itself as a post-quantum blockchain built around NIST-standardized lattice cryptography from genesis. Its materials describe ML-DSA, standardized as FIPS 204 and derived from CRYSTALS-Dilithium, as the network’s transaction-signing mechanism. They also reference ML-KEM, standardized as FIPS 203 and derived from CRYSTALS-Kyber, for quantum-safe key encapsulation in node communications and client sessions.
+[QubitChain](https://web.archive.org/web/20251108234158/https://qubitchain.io/) presents itself as a post-quantum blockchain built around NIST-standardized lattice cryptography from genesis. Its materials describe ML-DSA, standardized as FIPS 204 and derived from CRYSTALS-Dilithium, as the network’s transaction-signing mechanism. They also reference ML-KEM, standardized as FIPS 203 and derived from CRYSTALS-Kyber, for quantum-safe key encapsulation in node communications and client sessions.
 
 This gives QubitChain a natively post-quantum design rather than a retrofit migration path from elliptic-curve signatures. The tradeoff is that its security model appears closely tied to a specific set of NIST-standardized lattice primitives. That may be a strength in the near term, but it also makes crypto agility an important question: if standards, implementations, or best practices change over time, the network’s ability to adapt will matter as much as its initial algorithm choices.
 

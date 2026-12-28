@@ -81,7 +81,7 @@ On the other hand, Ethereum charges fixed amounts of gas for inserting new value
 
 ![Pie chart showing the distribution of Ethereum nodes run by web service providers, where Amazon.com the largest slice at 65.0%.](images/image8.png "image_tooltip")
  \
-_Distribution of Ethereum nodes run by web service providers. Source: [Ethernodes](https://ethernodes.org/networkType/Hosting)._
+_Distribution of Ethereum nodes run by web service providers. Source: [Ethernodes](https://www.ethernodes.org/network-types)._
 
 As a result, over 62% of Ethereum's full nodes currently rely on centralized cloud computing providers, with 65% of these hosted nodes being run on AWS. That is to say, Ethereum is already exposed to central points of failure due to a severe lack of decentralization at the node level, meaning that if a state actor were to attack Ethereum at the protocol level, all they would need to do is go after a couple of centralized, well-regulated entities.
 

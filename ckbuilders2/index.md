@@ -90,7 +90,7 @@ The project is still under active development, with a version-one rebuild underw
 
 Smilez has also been working on [FiberFlow](https://github.com/chukwuma619/fiberflow), which addresses a related but distinct problem: helping merchants accept payments through Fiber. The project combines a self-hosted payment backend with invoice and webhook APIs, a checkout page, and a merchant dashboard. The aim is to reduce the amount of custom infrastructure a store would otherwise need to accept payments through Fiber channels.
 
-FiberFlow has a public testnet demo, including a [customer demo store](https://fiberflow-eight.vercel.app/) and a [merchant dashboard](https://backr.site/). It remains in active development, so it is more accurate to describe it as a working testnet demonstration than a fully launched payment product.
+FiberFlow has a public testnet demo, including a customer demo store and a merchant dashboard. It remains in active development, so it is more accurate to describe it as a working testnet demonstration than a fully launched payment product.
 
 The two projects complement each other. Fiber Studio focuses on making a node easier to run; FiberFlow focuses on making payment acceptance easier to integrate. Both reflect Smilez's interest in removing friction between the underlying technology and the people who might want to use it.
 

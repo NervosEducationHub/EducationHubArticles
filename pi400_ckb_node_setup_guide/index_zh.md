@@ -174,11 +174,11 @@ sudo apt-get install -y git gcc libc6-dev pkg-config libssl-dev libclang-dev cla
 
 接下来安装所需的 Openssl 库。
 
-wget http://ports.ubuntu.com/pool/main/o/openssl/libssl1.1\_1.1.0g-2ubuntu4\_arm64.deb
+wget http://ports.ubuntu.com/pool/main/o/openssl/libssl1.1_1.1.0g-2ubuntu4_arm64.deb
 
 sudo dpkg -i libssl1.1\_1.1.0g-2ubuntu4\_arm64.deb
 
-wget http://ports.ubuntu.com/pool/main/o/openssl/openssl\_1.1.1f-1ubuntu2\_arm64.deb
+wget http://ports.ubuntu.com/pool/main/o/openssl/openssl_1.1.1f-1ubuntu2_arm64.deb
 
 sudo dpkg -i openssl\_1.1.1f-1ubuntu2\_arm6d ![终端从 Ubuntu 软件包归档下载 ARM64 版libssl1.1 的 Debian 安装包。](images/image24.png)![终端确认 ARM64 版 OpenSSL 1.1.1f 的 Debian 安装包已下载完成。](images/image25.png)
 

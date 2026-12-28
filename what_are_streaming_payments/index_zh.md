@@ -131,7 +131,7 @@ AI 智能体可能在一分钟内发出 12 次 API 请求，下一分钟却一�
 
 Fiber 还支持多种资产类型，包括 CKB 和稳定币等用户自定义代币（User-Defined Tokens），让流式支付可以使用更适合为数字服务定价的资产。
 
-要进一步了解 Fiber 如何为这种自主经济提供基础设施，请参阅[*《Fiber Network：面向数字经济的开放支付网络》*](https://www.nervos.org/knowledge-base/fiber_network#machine-to-machine_payments)*。*
+要进一步了解 Fiber 如何为这种自主经济提供基础设施，请参阅[*《Fiber Network：面向数字经济的开放支付网络》*](https://www.nervos.org/knowledge-base/fiber_network#user-content-section-6)*。*
 
 ## 结语
 
