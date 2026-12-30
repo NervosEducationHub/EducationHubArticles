@@ -69,10 +69,10 @@ Nervos CKB takes [crypto-agnostic](https://www.nervos.org/knowledge-base/blockch
 
 At the same time, CKB comes with proven defaults:
 
-- [**BLAKE2b (ckbhash)](https://docs.nervos.org/docs/ckb-fundamentals/ckbhash):** Used as CKB's primary 256-bit hash function for transaction IDs, Cell data hashes, Script code hashes, and block state commitments.
-- [**Eaglesong](https://medium.com/nervosnetwork/the-proof-of-work-function-of-nervos-ckb-3cc8364464d9):** A custom, hardware-friendly [sponge hash function](https://en.wikipedia.org/wiki/Sponge_function) designed specifically for CKB's Proof-of-Work mining consensus ([NC-Max](https://www.ndss-symposium.org/ndss-paper/auto-draft-255/)).
+- **[BLAKE2b (ckbhash)](https://docs.nervos.org/docs/ckb-fundamentals/ckbhash):** Used as CKB's primary 256-bit hash function for transaction IDs, Cell data hashes, Script code hashes, and block state commitments.
+- **[Eaglesong](https://medium.com/nervosnetwork/the-proof-of-work-function-of-nervos-ckb-3cc8364464d9):** A custom, hardware-friendly [sponge hash function](https://en.wikipedia.org/wiki/Sponge_function) designed specifically for CKB's Proof-of-Work mining consensus ([NC-Max](https://www.ndss-symposium.org/ndss-paper/auto-draft-255/)).
 
-- [**secp256k1](https://www.nervos.org/knowledge-base/secp256k1_a_key_algorithm) + Blake160:** a standard spending-check program used in CKB's default system [Lock Script](https://docs.nervos.org/docs/ecosystem-scripts/secp256k1_blake160_sighash_all). This pairing verifies [digital signatures](https://www.nervos.org/knowledge-base/what_is_a_digital_signature_in_blockchain) by recovering the signer's public key, hashing it into a shortened 20-byte digest (Blake160), and matching that hash against the Cell's spending condition.
+- **[secp256k1](https://www.nervos.org/knowledge-base/secp256k1_a_key_algorithm) + Blake160:** a standard spending-check program used in CKB's default system [Lock Script](https://docs.nervos.org/docs/ecosystem-scripts/secp256k1_blake160_sighash_all). This pairing verifies [digital signatures](https://www.nervos.org/knowledge-base/what_is_a_digital_signature_in_blockchain) by recovering the signer's public key, hashing it into a shortened 20-byte digest (Blake160), and matching that hash against the Cell's spending condition.
 
 ## Frequently Asked Questions
 
