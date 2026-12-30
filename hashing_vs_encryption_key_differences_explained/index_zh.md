@@ -69,10 +69,10 @@ Nervos CKB 对这些密码学基础组件采用[不绑定特定密码算法（cr
 
 同时，CKB 也提供了经过实践检验的默认方案：
 
-- [**BLAKE2b (ckbhash)](https://docs.nervos.org/docs/ckb-fundamentals/ckbhash):** 作为 CKB 主要的 256 位哈希函数，用于交易 ID、Cell 数据哈希、脚本代码哈希以及区块状态承诺。
-- [**Eaglesong](https://medium.com/nervosnetwork/the-proof-of-work-function-of-nervos-ckb-3cc8364464d9):** 一种定制、对硬件实现友好的[海绵哈希函数（sponge hash function）](https://en.wikipedia.org/wiki/Sponge_function)，专为 CKB 的工作量证明（Proof-of-Work）挖矿共识（[NC-Max](https://www.ndss-symposium.org/ndss-paper/auto-draft-255/)）设计。
+- **[BLAKE2b (ckbhash)](https://docs.nervos.org/docs/ckb-fundamentals/ckbhash):** 作为 CKB 主要的 256 位哈希函数，用于交易 ID、Cell 数据哈希、脚本代码哈希以及区块状态承诺。
+- **[Eaglesong](https://medium.com/nervosnetwork/the-proof-of-work-function-of-nervos-ckb-3cc8364464d9):** 一种定制、对硬件实现友好的[海绵哈希函数（sponge hash function）](https://en.wikipedia.org/wiki/Sponge_function)，专为 CKB 的工作量证明（Proof-of-Work）挖矿共识（[NC-Max](https://www.ndss-symposium.org/ndss-paper/auto-draft-255/)）设计。
 
-- [**secp256k1](https://www.nervos.org/knowledge-base/secp256k1_a_key_algorithm) + Blake160:** CKB 默认系统[锁定脚本（Lock Script）](https://docs.nervos.org/docs/ecosystem-scripts/secp256k1_blake160_sighash_all)使用的标准花费检查程序。这一组合用于验证[数字签名](https://www.nervos.org/knowledge-base/what_is_a_digital_signature_in_blockchain)：先恢复签名者的公钥，将公钥哈希为缩短的 20 字节摘要（Blake160），再将该哈希值与 Cell 的花费条件进行匹配。
+- **[secp256k1](https://www.nervos.org/knowledge-base/secp256k1_a_key_algorithm) + Blake160:** CKB 默认系统[锁定脚本（Lock Script）](https://docs.nervos.org/docs/ecosystem-scripts/secp256k1_blake160_sighash_all)使用的标准花费检查程序。这一组合用于验证[数字签名](https://www.nervos.org/knowledge-base/what_is_a_digital_signature_in_blockchain)：先恢复签名者的公钥，将公钥哈希为缩短的 20 字节摘要（Blake160），再将该哈希值与 Cell 的花费条件进行匹配。
 
 ## 常见问题
 
